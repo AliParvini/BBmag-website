@@ -60,7 +60,7 @@ menu:
       pageRef: /interviews
       weight: 3
     - identifier: staff
-      name: Authors
+      name: Members
       pageRef: /staff
       weight: 4
     - identifier: contests
